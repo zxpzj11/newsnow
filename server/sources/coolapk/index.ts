@@ -29,7 +29,7 @@ export default defineSource({
     if (!r.data.length) throw new Error("Failed to fetch")
     return r.data.filter(k => k.id).map(i => ({
       id: i.id,
-      title: i.editor_title || load(i.message).text().split("\n")[0],
+      title: (i.editor_title || load(i.message).text().split("\n")[0]).slice(0, 60),
       url: i.shareUrl,
       extra: {
         info: i.targetRow?.subTitle,

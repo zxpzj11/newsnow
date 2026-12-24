@@ -30,7 +30,7 @@ export default defineSource({
     return r.data.filter(k => k.id).map(i => ({
       id: i.id,
       title: (i.editor_title || load(i.message).text().split("\n")[0]).slice(0, 60),
-      url: i.shareUrl,
+      url: `https://www.coolapk.com/feed/${i.id}`,
       extra: {
         info: i.targetRow?.subTitle,
         // date: new Date(i.dateline * 1000).getTime(),

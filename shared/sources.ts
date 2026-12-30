@@ -195,11 +195,6 @@ export const originSources = {
     home: "https://www.fastbull.cn",
     column: "finance",
     sub: {
-      express: {
-        title: "快讯",
-        type: "realtime",
-        interval: Time.Realtime,
-      },
       news: {
         title: "头条",
         interval: Time.Common,
@@ -226,6 +221,7 @@ export const originSources = {
     column: "tech",
     type: "hottest",
     home: "https://www.producthunt.com/",
+    disable: true,
   },
   "github": {
     name: "Github",
@@ -261,6 +257,7 @@ export const originSources = {
     home: "https://www.kuaishou.com",
   },
   "kaopu": {
+    disable: true,
     name: "靠谱新闻",
     column: "world",
     color: "gray",
@@ -283,6 +280,7 @@ export const originSources = {
     home: "https://www.baidu.com",
   },
   "linuxdo": {
+    disable: true,
     name: "LINUX DO",
     column: "tech",
     color: "slate",
